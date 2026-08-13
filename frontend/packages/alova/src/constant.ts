@@ -1,0 +1,2 @@
+
+export const BACKEND_ERROR_CODE = 'BACKEND_ERROR';
